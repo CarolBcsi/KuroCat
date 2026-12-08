@@ -95,9 +95,12 @@ export type ProceduralMount = 'body' | 'head' | 'leftArm' | 'rightArm' | 'tail' 
 export interface ProceduralPrimitive {
   mount: ProceduralMount;
   shape: ProceduralShape;
-  pos: [number, number, number];
+  pos?: [number, number, number];
   rot?: [number, number, number];
-  scale: [number, number, number];
+  scale?: [number, number, number];
+  from?: [number, number, number];
+  to?: [number, number, number];
+  radius?: number;
   color: string;
   emissive?: string;
   roughness?: number;
