@@ -830,6 +830,16 @@ export class PlazaGlb3DAdapter implements Character3DAdapter {
     arm.upperArm.updateWorldMatrix(true, false);
     arm.upperArm.getWorldPosition(this.tmpShoulderW);
 
+    // Clamp target inside actual reachable arm sphere so short-armed chibi GLBs never hyper-extend or tear
+    const worldScale = Math.max(0.05, this.root.scale.x * (rig.scene.scale.x || 1));
+    const maxArmReach = Math.max(0.12, (arm.upperLen + arm.lowerLen) * worldScale);
+    const clampedTarget = targetWorld.clone().sub(this.tmpShoulderW);
+    const dist = clampedTarget.length();
+    if (dist > maxArmReach * 0.94 && dist > 1e-4) {
+      clampedTarget.multiplyScalar((maxArmReach * 0.94) / dist);
+    }
+    clampedTarget.add(this.tmpShoulderW);
+
     if (chinPole) {
       // Natural downward-outward elbow pole for chin-resting pondering pose
       this.tmpPoleW.set(
@@ -846,7 +856,7 @@ export class PlazaGlb3DAdapter implements Character3DAdapter {
       );
     }
 
-    this.ikSolver.solve(rig, arm, targetWorld, this.tmpPoleW, 0.985);
+    this.ikSolver.solve(rig, arm, clampedTarget, this.tmpPoleW, 0.96);
 
     if (blendWeight < 0.995) {
       this.tmpUpperPost.copy(arm.upperArm.quaternion);
@@ -915,11 +925,16 @@ export class PlazaGlb3DAdapter implements Character3DAdapter {
     this.thinkAmt = ta;
     const hasHeadBone = Boolean(this.humanoidRig?.bones.head && !this.mixer);
     const holderThinkTilt = hasHeadBone ? 0 : ta;
-    let bodyShiftX = -0.26 * mb;
+    const leftArmForReach = this.humanoidRig?.viewerLeftArm ?? null;
+    const armReachRatio = leftArmForReach
+      ? clampNum((leftArmForReach.upperLen + leftArmForReach.lowerLen) * (this.humanoidRig?.scene.scale.x || 1) / 0.72, 0.45, 1.15)
+      : 1;
+    const maxMouseShift = clampNum(0.46 - armReachRatio * 0.14, 0.28, 0.44);
+    let bodyShiftX = -Math.min(0.32, maxMouseShift) * mb;
     let bodyShiftZ = 0.06 * mb;
     if (isMousing) {
       this.tmpLocal.copy(state.leftPawWorld).sub(state.rootPos).multiplyScalar(invScale);
-      bodyShiftX = clampNum((this.tmpLocal.x + 0.42) * 0.34, -0.38, 0) * mb;
+      bodyShiftX = clampNum((this.tmpLocal.x + 0.42) * 0.42, -maxMouseShift, 0) * mb;
     }
 
     const breath = Math.sin(this.breathPhase) * 0.018 * (1 + state.sleepAmt * 0.4);
