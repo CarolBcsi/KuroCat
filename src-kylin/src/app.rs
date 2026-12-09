@@ -2947,7 +2947,9 @@ fn start_hit_test_loop(app: AppHandle) {
 }
 
 pub fn dispatch_ipc_command(app: &AppHandle, label: &str, cmd: &str, args: Value) -> IpcReply {
-    let json_ok = |v: Value| IpcReply::Json(v.to_string());
+    fn json_ok<T: Serialize>(v: T) -> IpcReply {
+        IpcReply::Json(serde_json::to_string(&v).unwrap_or_else(|_| "null".to_string()))
+    }
     let state = app.state::<AppState>();
 
     match cmd {
