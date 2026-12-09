@@ -43,7 +43,7 @@
 > 🚨 **谨防假冒木马站 `kurocat.net`！** 唯一官方：[**kurocat.org**](https://kurocat.org/) · [GitHub](https://github.com/qianyiai/KuroCat) · [**安全公告**](https://kurocat.org/security/) · [`SECURITY.md`](./.github/SECURITY.md)
 
 <p>
-  <a href="https://www.aliyun.com/minisite/goods?userCode=so8zsyco" target="_blank" rel="noopener sponsored">
+  <a href="https://kurocat.org/go/aliyun/" target="_blank" rel="noopener sponsored">
     <img src="docs/aliyun-promo-banner.svg" alt="阿里云官方云小站 · KuroCat 粉丝专属 7.5 折折上折（Token Plan / Qoder CN / 百炼大模型 / 轻量云主机）" width="100%" />
   </a>
 </p>
