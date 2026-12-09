@@ -285,14 +285,35 @@
     "inline_import_placeholder": "Cole o código KC2D- / KC3D-…",
     "inline_import_submit": "Importar",
     "inline_open_studio": "Praça Skins ↗",
-    "inline_imported_skins": "Importados",
+    "inline_builtin_breeds": "Da casa",
+    "inline_imported_skins": "Adotados",
     "inline_plaza_acc": "Acessórios Plaza",
     "inline_acc_clear": "Remover",
     "inline_acc_empty": "Importe chapéus, óculos e laços do estúdio",
     "inline_noncat_gear_note": "Acessórios de gato não se aplicam a este personagem",
     "section_gear_acc": "Acessórios",
     "section_display_size": "Tela e tamanho",
-    "update_changelog_title": "Ver novidades da v{ver}"
+    "update_changelog_title": "Ver novidades da v{ver}",
+    "section_skills": "✨ Skills",
+    "inline_open_skills": "Praça de Skills ↗",
+    "inline_add_skill_btn": "+ Adicionar skill",
+    "inline_add_skill_title": "Cole um código de skill (KCS-) para instalar",
+    "inline_skill_placeholder": "Cole o código (ex: KCS-DAILY-STATS)…",
+    "inline_skill_submit": "Instalar",
+    "skill_open_title": "Clique para abrir o painel",
+    "skill_open_failed": "Falha ao abrir a janela da skill",
+    "skill_sub_today_keys": "{keys} teclas hoje",
+    "skill_sub_clocked_out": "Saída {time} · {keys} teclas",
+    "skill_sub_active": "Ativo",
+    "skill_sub_paused": "Pausado",
+    "skill_toggle_enable": "Ativar skill",
+    "skill_toggle_pause": "Pausar skill",
+    "skill_uninstall_title": "Desinstalar skill",
+    "skill_code_empty": "Cole primeiro um código de skill (KCS-DAILY-STATS)",
+    "skill_installing": "Baixando e verificando skill…",
+    "skill_install_ok": "\"{name}\" instalada ({source})",
+    "skill_install_failed": "Falha na instalação. Verifique o código ou a rede.",
+    "skill_open_btn": "Abrir painel"
   },
   "privacy": {
     "keys_hidden": "🔒 Senha · teclas ocultas",
@@ -552,5 +573,9 @@
       "context_limit": "Limite de contexto atingido",
       "setup_ok": "Companheiro de IA conectado!"
     }
+  },
+  "skills": {
+    "workday_reminder_toast": "⏰ Hora de sair ({time})! {keys} teclas hoje — ver relatório",
+    "workday_auto_opened": "🎉 Hora de sair ({time})! Relatório aberto ({keys} teclas)"
   }
 }

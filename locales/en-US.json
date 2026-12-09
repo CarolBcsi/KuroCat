@@ -285,14 +285,35 @@
     "inline_import_placeholder": "Paste KC2D- / KC3D- or offline code…",
     "inline_import_submit": "Import",
     "inline_open_studio": "Skin Plaza ↗",
-    "inline_imported_skins": "Imported",
+    "inline_builtin_breeds": "Resident Pals",
+    "inline_imported_skins": "My Adoptions",
     "inline_plaza_acc": "Plaza Accessories",
     "inline_acc_clear": "Clear",
     "inline_acc_empty": "Import hats, glasses & bowties from Skin Plaza",
     "inline_noncat_gear_note": "Cat collars & accessories aren't available for this character",
     "section_gear_acc": "Gear & Accessories",
     "section_display_size": "Display & Size",
-    "update_changelog_title": "View v{ver} release notes"
+    "update_changelog_title": "View v{ver} release notes",
+    "section_skills": "✨ Skills",
+    "inline_open_skills": "Skills Plaza ↗",
+    "inline_add_skill_btn": "+ Add Skill",
+    "inline_add_skill_title": "Paste a skill code (KCS-) to install",
+    "inline_skill_placeholder": "Paste skill code (e.g. KCS-DAILY-STATS)…",
+    "inline_skill_submit": "Install",
+    "skill_open_title": "Click to open skill panel",
+    "skill_open_failed": "Failed to open skill window",
+    "skill_sub_today_keys": "{keys} keys today",
+    "skill_sub_clocked_out": "Off {time} · {keys} keys",
+    "skill_sub_active": "Active",
+    "skill_sub_paused": "Paused",
+    "skill_toggle_enable": "Enable skill",
+    "skill_toggle_pause": "Pause skill",
+    "skill_uninstall_title": "Uninstall skill",
+    "skill_code_empty": "Paste a skill code first (e.g. KCS-DAILY-STATS)",
+    "skill_installing": "Downloading & verifying skill…",
+    "skill_install_ok": "Installed \"{name}\" ({source})",
+    "skill_install_failed": "Skill install failed. Check code or network.",
+    "skill_open_btn": "Open Panel"
   },
   "privacy": {
     "keys_hidden": "🔒 Password entry · keys hidden",
@@ -552,5 +573,9 @@
       "context_limit": "Context limit reached",
       "setup_ok": "AI companion connected!"
     }
+  },
+  "skills": {
+    "workday_reminder_toast": "⏰ Clock-out time ({time})! {keys} keys today — click for report",
+    "workday_auto_opened": "🎉 Clock-out time ({time})! Daily report opened ({keys} keys)"
   }
 }

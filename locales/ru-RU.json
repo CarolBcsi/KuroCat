@@ -285,14 +285,35 @@
     "inline_import_placeholder": "Вставьте код KC2D- / KC3D-…",
     "inline_import_submit": "Ок",
     "inline_open_studio": "Площадь ↗",
-    "inline_imported_skins": "Импортированные",
+    "inline_builtin_breeds": "Свои друзья",
+    "inline_imported_skins": "Приёмные",
     "inline_plaza_acc": "Аксессуары",
     "inline_acc_clear": "Снять",
     "inline_acc_empty": "Импортируйте шляпы, очки и банты из студии",
     "inline_noncat_gear_note": "Кошачьи аксессуары недоступны для этого персонажа",
     "section_gear_acc": "Украшения",
     "section_display_size": "Экран и размер",
-    "update_changelog_title": "Список изменений v{ver}"
+    "update_changelog_title": "Список изменений v{ver}",
+    "section_skills": "✨ Навыки",
+    "inline_open_skills": "Каталог Skills ↗",
+    "inline_add_skill_btn": "+ Добавить",
+    "inline_add_skill_title": "Вставьте код навыка (KCS-) для установки",
+    "inline_skill_placeholder": "Код навыка (напр. KCS-DAILY-STATS)…",
+    "inline_skill_submit": "Скачать",
+    "skill_open_title": "Нажмите, чтобы открыть панель навыка",
+    "skill_open_failed": "Не удалось открыть окно навыка",
+    "skill_sub_today_keys": "Сегодня {keys} кл.",
+    "skill_sub_clocked_out": "Конец {time} · {keys} кл.",
+    "skill_sub_active": "Активно",
+    "skill_sub_paused": "На паузе",
+    "skill_toggle_enable": "Включить навык",
+    "skill_toggle_pause": "Приостановить навык",
+    "skill_uninstall_title": "Удалить навык",
+    "skill_code_empty": "Сначала вставьте код навыка (KCS-DAILY-STATS)",
+    "skill_installing": "Загрузка и проверка навыка…",
+    "skill_install_ok": "Установлен «{name}» ({source})",
+    "skill_install_failed": "Ошибка установки. Проверьте код или сеть.",
+    "skill_open_btn": "Открыть"
   },
   "privacy": {
     "keys_hidden": "🔒 Ввод пароля · клавиши скрыты",
@@ -552,5 +573,9 @@
       "context_limit": "Достигнут предел контекста",
       "setup_ok": "ИИ-компаньон подключён!"
     }
+  },
+  "skills": {
+    "workday_reminder_toast": "⏰ Пора заканчивать ({time})! {keys} нажатий — открыть отчёт",
+    "workday_auto_opened": "🎉 Время {time}! Дневной отчёт открыт ({keys} нажатий)"
   }
 }

@@ -285,14 +285,35 @@
     "inline_import_placeholder": "KC2D- / KC3D- Code einfügen…",
     "inline_import_submit": "Laden",
     "inline_open_studio": "Skin-Plaza ↗",
-    "inline_imported_skins": "Importiert",
+    "inline_builtin_breeds": "Stammcrew",
+    "inline_imported_skins": "Adoptiert",
     "inline_plaza_acc": "Plaza-Zubehör",
     "inline_acc_clear": "Ablegen",
     "inline_acc_empty": "Hüte, Brillen & Schleifen aus dem Studio importieren",
     "inline_noncat_gear_note": "Katzen-Zubehör ist für diesen Charakter nicht verfügbar",
     "section_gear_acc": "Zubehör",
     "section_display_size": "Anzeige & Größe",
-    "update_changelog_title": "Änderungen in v{ver} anzeigen"
+    "update_changelog_title": "Änderungen in v{ver} anzeigen",
+    "section_skills": "✨ Skills",
+    "inline_open_skills": "Skills-Markt ↗",
+    "inline_add_skill_btn": "+ Skill hinzufügen",
+    "inline_add_skill_title": "Skill-Code (KCS-) zum Installieren einfügen",
+    "inline_skill_placeholder": "Skill-Code einfügen (z.B. KCS-DAILY-STATS)…",
+    "inline_skill_submit": "Laden",
+    "skill_open_title": "Klicken zum Öffnen",
+    "skill_open_failed": "Skill-Fenster konnte nicht geöffnet werden",
+    "skill_sub_today_keys": "{keys} Tasten heute",
+    "skill_sub_clocked_out": "Feierabend {time} · {keys} Tasten",
+    "skill_sub_active": "Aktiv",
+    "skill_sub_paused": "Pausiert",
+    "skill_toggle_enable": "Skill aktivieren",
+    "skill_toggle_pause": "Skill pausieren",
+    "skill_uninstall_title": "Skill entfernen",
+    "skill_code_empty": "Bitte zuerst einen Skill-Code einfügen (KCS-DAILY-STATS)",
+    "skill_installing": "Skill wird geladen & geprüft…",
+    "skill_install_ok": "„{name}“ installiert ({source})",
+    "skill_install_failed": "Installation fehlgeschlagen. Code oder Netz prüfen.",
+    "skill_open_btn": "Öffnen"
   },
   "privacy": {
     "keys_hidden": "🔒 Passwort · Tasten verborgen",
@@ -552,5 +573,9 @@
       "context_limit": "Kontextlimit erreicht",
       "setup_ok": "KI-Begleiter verbunden!"
     }
+  },
+  "skills": {
+    "workday_reminder_toast": "⏰ Feierabend ({time})! {keys} Tasten heute — Bericht öffnen",
+    "workday_auto_opened": "🎉 Feierabend ({time})! Tagesbericht geöffnet ({keys} Tasten)"
   }
 }

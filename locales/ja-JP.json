@@ -285,14 +285,35 @@
     "inline_import_placeholder": "KC2D- / KC3D- コードを貼り付け…",
     "inline_import_submit": "読込",
     "inline_open_studio": "スキン広場 ↗",
-    "inline_imported_skins": "インポート済み",
+    "inline_builtin_breeds": "おうちの子",
+    "inline_imported_skins": "お迎えした子",
     "inline_plaza_acc": "広場アクセ",
     "inline_acc_clear": "外す",
     "inline_acc_empty": "工房から帽子・メガネ・リボンを取り込んで重ね付けできます",
     "inline_noncat_gear_note": "このキャラは猫専用アクセサリ非対応です",
     "section_gear_acc": "アクセサリ",
     "section_display_size": "画面とサイズ",
-    "update_changelog_title": "v{ver} の更新内容を見る"
+    "update_changelog_title": "v{ver} の更新内容を見る",
+    "section_skills": "✨ スキル",
+    "inline_open_skills": "スキル広場 ↗",
+    "inline_add_skill_btn": "+ スキル追加",
+    "inline_add_skill_title": "スキルコード (KCS-) を貼り付けて導入",
+    "inline_skill_placeholder": "スキルコードを入力 (例: KCS-DAILY-STATS)…",
+    "inline_skill_submit": "導入",
+    "skill_open_title": "クリックしてスキルを開く",
+    "skill_open_failed": "スキル画面を開けませんでした",
+    "skill_sub_today_keys": "今日 {keys} キー",
+    "skill_sub_clocked_out": "退勤 {time} · {keys} 打鍵",
+    "skill_sub_active": "稼働中",
+    "skill_sub_paused": "一時停止",
+    "skill_toggle_enable": "スキルを有効化",
+    "skill_toggle_pause": "スキルを一時停止",
+    "skill_uninstall_title": "スキルを削除",
+    "skill_code_empty": "スキルコードを入力してください (KCS-DAILY-STATS)",
+    "skill_installing": "スキルを取得・検証中…",
+    "skill_install_ok": "「{name}」を導入しました ({source})",
+    "skill_install_failed": "導入に失敗しました。コードまたは通信を確認してください",
+    "skill_open_btn": "パネルを開く"
   },
   "privacy": {
     "keys_hidden": "🔒 パスワード入力中 · キー非表示",
@@ -552,5 +573,9 @@
       "context_limit": "コンテキスト上限に到達",
       "setup_ok": "AI コンパニオン設定完了！"
     }
+  },
+  "skills": {
+    "workday_reminder_toast": "⏰ {time} 退勤時刻です！今日 {keys} 打鍵・クリックで戦績を見る",
+    "workday_auto_opened": "🎉 {time} 退勤時刻です！今日の戦績を開きました ({keys} 打鍵)"
   }
 }

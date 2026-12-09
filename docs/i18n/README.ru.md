@@ -40,7 +40,7 @@
 
 > 🚨 **Фейк с вирусом `kurocat.net`!** Официально: [**kurocat.org**](https://kurocat.org/ru/) · [GitHub](https://github.com/qianyiai/KuroCat) · [**Безопасность**](https://kurocat.org/ru/security/) · [`SECURITY.md`](../../.github/SECURITY.md)
 
-## 🎬 Живые Демо &nbsp;<a href="https://trendshift.io/repositories/372353?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-372353" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/372353/daily?language=TypeScript" alt="qianyiai/KuroCat | Trendshift" width="155" height="34" align="absmiddle" /></a>
+## 🎬 Живые Демо &nbsp;<a href="https://trendshift.io/repositories/372353?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-372353" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/372353/daily?language=TypeScript" alt="qianyiai/KuroCat | Trendshift" width="155" height="34" align="absmiddle" /></a>&nbsp;<a href="https://trendshift.io/repositories/372353?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-372353" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/372353/daily?language=Rust" alt="qianyiai/KuroCat | Trendshift Rust #8" width="155" height="34" align="absmiddle" /></a>
 
 <a href="https://kurocat.org/ru/" target="_blank" rel="noopener">
   <img src="../hero-demo-en.webp" alt="Живое демо KuroCat: 3D чёрный кот + BigFish" width="100%" />
@@ -308,7 +308,8 @@ npm run tauri:build
 Распространяется под [MIT License](../../LICENSE). Полностью бесплатно и с открытым исходным кодом — если KuroCat радует вас за работой или на стриме, поставьте ⭐ Star!
 
 - **🐳 BigFish** использует материалы MIT-проекта [PC2005-cloud/dsh-pet](https://github.com/PC2005-cloud/dsh-pet) (основан на [QCYTSN/dsh-dafeiyu](https://github.com/QCYTSN/dsh-dafeiyu)); см. `src/assets/dafeiyu/LICENSE-MIT.txt`.
-- **Контрибьюторы**: Особая благодарность [@XYZliang](https://github.com/XYZliang), [@CandySunPlus](https://github.com/CandySunPlus) (#51), [@Jack-GPT](https://github.com/Jack-GPT) (#47, #64), [@Mangome](https://github.com/Mangome) (#67, #68), [@Zyred9](https://github.com/Zyred9) (#42, #48), [@bj-wangxiaoxiao](https://github.com/bj-wangxiaoxiao) (#65, #93), [@hacksmo](https://github.com/hacksmo) (#45), [@LiMuhua](https://github.com/LiMuhua) (#75), [@wte-81](https://github.com/wte-81) (#56, #83, #111), [@Perfect9s](https://github.com/Perfect9s) (#86, #180), [@oitsukiii](https://github.com/oitsukiii) (#123), [@hsm-lv](https://github.com/hsm-lv) (#141), [@Fav](https://github.com/Fav) (#237) и [@XunYeVicky](https://github.com/XunYeVicky) (#242).
+- **🎨 Вклад в код Площадки скинов**: Особая благодарность [@XunYeVicky](https://github.com/XunYeVicky) за вклад в код [Площадки скинов KuroCat](https://kurocat.org/skins/) и системы гардероба (включая #242).
+- **Контрибьюторы**: Особая благодарность [@XYZliang](https://github.com/XYZliang), [@CandySunPlus](https://github.com/CandySunPlus) (#51), [@Jack-GPT](https://github.com/Jack-GPT) (#47, #64), [@Mangome](https://github.com/Mangome) (#67, #68), [@Zyred9](https://github.com/Zyred9) (#42, #48), [@bj-wangxiaoxiao](https://github.com/bj-wangxiaoxiao) (#65, #93), [@hacksmo](https://github.com/hacksmo) (#45), [@LiMuhua](https://github.com/LiMuhua) (#75), [@wte-81](https://github.com/wte-81) (#56, #83, #111), [@Perfect9s](https://github.com/Perfect9s) (#86, #180), [@oitsukiii](https://github.com/oitsukiii) (#123), [@hsm-lv](https://github.com/hsm-lv) (#141), [@Fav](https://github.com/Fav) (#237) и [@XunYeVicky](https://github.com/XunYeVicky) (#242, Площадка скинов).
 
 ---
 

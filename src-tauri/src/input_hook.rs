@@ -5,7 +5,7 @@ use std::sync::atomic::{AtomicBool, AtomicU32, AtomicU64, Ordering};
 use std::sync::mpsc;
 use std::sync::OnceLock;
 use std::time::{Duration, Instant};
-use tauri::{AppHandle, Emitter};
+use tauri::{AppHandle, Emitter, Manager};
 
 #[derive(Debug, Clone, Serialize)]
 #[serde(tag = "kind", rename_all = "camelCase")]
@@ -1489,6 +1489,13 @@ pub fn start_global_hooks(app: AppHandle) {
                             }
                             if !repeat {
                                 KEY_EVENTS_RECEIVED.fetch_add(1, Ordering::Relaxed);
+                                if crate::activity_stats::record_key_press()
+                                    && app.get_webview_window("skill-host").is_some()
+                                    && crate::activity_stats::should_emit_live_tick(1000)
+                                {
+                                    let snap = crate::activity_stats::get_day_snapshot(None);
+                                    let _ = app.emit_to("skill-host", "kuro-activity-tick", snap);
+                                }
                             }
                             emit_input(&app, InputEvent::KeyDown { vk, scan, repeat });
                         }
@@ -1550,6 +1557,13 @@ pub fn start_global_hooks(app: AppHandle) {
                         }
                         if let Some(i) = btn_index(btn) {
                             mouse_down[i] = true;
+                        }
+                        if crate::activity_stats::record_mouse_click()
+                            && app.get_webview_window("skill-host").is_some()
+                            && crate::activity_stats::should_emit_live_tick(1000)
+                        {
+                            let snap = crate::activity_stats::get_day_snapshot(None);
+                            let _ = app.emit_to("skill-host", "kuro-activity-tick", snap);
                         }
                         emit_input(
                             &app,
@@ -6673,6 +6687,7 @@ pub(crate) fn is_safe_user_name(name: &str) -> bool {
 pub(crate) fn build_input_grant_script(user: &str, uid: &str) -> String {
     format!(
         "set -e\n\
+         PATH=\"$PATH:/usr/sbin:/sbin\"\n\
          usermod -aG input -- '{user}'\n\
          if command -v setfacl >/dev/null 2>&1; then\n\
          \x20 for d in /dev/input/event*; do\n\
@@ -7729,10 +7744,25 @@ pub mod linux_hook {
 
     static LINUX_SESSION_LOCKED: AtomicBool = AtomicBool::new(false);
 
-    fn command_exists(name: &str) -> bool {
-        std::env::var_os("PATH")
-            .map(|paths| std::env::split_paths(&paths).any(|dir| dir.join(name).is_file()))
+    fn is_executable_file(path: &std::path::Path) -> bool {
+        use std::os::unix::fs::PermissionsExt;
+        std::fs::metadata(path)
+            .map(|m| m.is_file() && (m.permissions().mode() & 0o111) != 0)
             .unwrap_or(false)
+    }
+
+    fn command_exists(name: &str) -> bool {
+        let in_path = std::env::var_os("PATH")
+            .map(|paths| std::env::split_paths(&paths).any(|dir| is_executable_file(&dir.join(name))))
+            .unwrap_or(false);
+        if in_path {
+            return true;
+        }
+        // On Debian / minimal Linux distros, `/usr/sbin` and `/sbin` (where `usermod` lives)
+        // are often omitted from a non-root user's `PATH`, even though `pkexec` runs with root PATH.
+        ["/usr/sbin", "/sbin", "/usr/bin", "/bin"]
+            .iter()
+            .any(|dir| is_executable_file(&std::path::Path::new(dir).join(name)))
     }
     static LINUX_WAKE_GEN: AtomicU64 = AtomicU64::new(0);
     static LINUX_LOCK_WATCHER_INIT: Once = Once::new();
@@ -8712,6 +8742,7 @@ mod tests {
         assert!(!is_safe_user_name(&"a".repeat(33)));
 
         let script = build_input_grant_script("leebro", "1000");
+        assert!(script.contains("PATH=\"$PATH:/usr/sbin:/sbin\""));
         assert!(script.contains("usermod -aG input -- 'leebro'"));
         assert!(script.contains("setfacl -m u:1000:r \"$d\" || true"));
         assert!(script.trim_end().ends_with("exit 0"));

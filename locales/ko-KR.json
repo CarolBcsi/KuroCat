@@ -285,14 +285,35 @@
     "inline_import_placeholder": "KC2D- / KC3D- 코드 붙여넣기…",
     "inline_import_submit": "적용",
     "inline_open_studio": "스킨 광장 ↗",
-    "inline_imported_skins": "가져온 스킨",
+    "inline_builtin_breeds": "우리 식구",
+    "inline_imported_skins": "입양한 친구",
     "inline_plaza_acc": "광장 액세서리",
     "inline_acc_clear": "해제",
     "inline_acc_empty": "스튜디오에서 모자·안경·리본을 가져와 착용할 수 있어요",
     "inline_noncat_gear_note": "이 캐릭터는 고양이 전용 액세서리를 지원하지 않습니다",
     "section_gear_acc": "꾸미기 & 액세서리",
     "section_display_size": "화면 및 크기",
-    "update_changelog_title": "v{ver} 업데이트 내용 보기"
+    "update_changelog_title": "v{ver} 업데이트 내용 보기",
+    "section_skills": "✨ 스킬",
+    "inline_open_skills": "스킬 광장 ↗",
+    "inline_add_skill_btn": "+ 스킬 추가",
+    "inline_add_skill_title": "스킬 코드(KCS-)를 붙여넣어 설치",
+    "inline_skill_placeholder": "스킬 코드 붙여넣기 (예: KCS-DAILY-STATS)…",
+    "inline_skill_submit": "설치",
+    "skill_open_title": "클릭하여 스킬 열기",
+    "skill_open_failed": "스킬 창을 열지 못했습니다",
+    "skill_sub_today_keys": "오늘 {keys}회 입력",
+    "skill_sub_clocked_out": "퇴근 {time} · {keys}타",
+    "skill_sub_active": "실행 중",
+    "skill_sub_paused": "일시정지",
+    "skill_toggle_enable": "스킬 켜기",
+    "skill_toggle_pause": "스킬 일시정지",
+    "skill_uninstall_title": "스킬 제거",
+    "skill_code_empty": "먼저 스킬 코드를 입력하세요 (KCS-DAILY-STATS)",
+    "skill_installing": "스킬 다운로드 및 검증 중…",
+    "skill_install_ok": "\"{name}\" 설치 완료 ({source})",
+    "skill_install_failed": "스킬 설치 실패. 코드나 네트워크를 확인하세요",
+    "skill_open_btn": "패널 열기"
   },
   "privacy": {
     "keys_hidden": "🔒 비밀번호 입력 중 · 키 숨김",
@@ -552,5 +573,9 @@
       "context_limit": "컨텍스트 한도 도달",
       "setup_ok": "AI 동반자 설정 완료!"
     }
+  },
+  "skills": {
+    "workday_reminder_toast": "⏰ {time} 퇴근 시간이에요! 오늘 {keys}타 — 클릭해 리포트 보기",
+    "workday_auto_opened": "🎉 {time} 퇴근 시간! 오늘의 리포트를 열었습니다 ({keys}타)"
   }
 }
