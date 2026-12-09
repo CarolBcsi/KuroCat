@@ -21,6 +21,7 @@
   <p>
     <a href="https://kurocat.org/pt/"><img src="https://img.shields.io/badge/Website-kurocat.org-d4f044?style=flat-square&logo=googlechrome&logoColor=111" alt="Official Website" /></a>
     <a href="https://kurocat.org/skins/?lang=pt"><img src="https://img.shields.io/badge/Skin%20Plaza-kurocat.org%2Fskins-d4f044?style=flat-square&amp;labelColor=18181b" alt="Praça de Skins KuroCat" /></a>
+    <a href="https://kurocat.org/skills/?lang=en"><img src="https://img.shields.io/badge/Skills%20Plaza-kurocat.org%2Fskills-d4f044?style=flat-square&amp;labelColor=18181b" alt="Praça de Skills KuroCat" /></a>
     <a href="https://github.com/qianyiai/KuroCat/stargazers"><img src="https://img.shields.io/github/stars/qianyiai/KuroCat?style=flat-square&color=eab308" alt="GitHub Stars" /></a>
     <a href="https://github.com/qianyiai/KuroCat/releases/latest"><img src="https://img.shields.io/github/v/release/qianyiai/KuroCat?style=flat-square&color=38bdf8" alt="Latest Release" /></a>
     <a href="https://github.com/qianyiai/KuroCat/blob/main/LICENSE"><img src="https://img.shields.io/github/license/qianyiai/KuroCat?style=flat-square&color=22c55e" alt="MIT License" /></a>
@@ -30,6 +31,7 @@
   <p>
     <a href="https://kurocat.org/pt/"><strong>🌐 Demo 3D</strong></a> &nbsp;·&nbsp;
     <a href="https://kurocat.org/skins/?lang=pt"><strong>🎨 Praça de Skins</strong></a> &nbsp;·&nbsp;
+    <a href="https://kurocat.org/skills/?lang=en"><strong>🧩 Praça de Skills</strong></a> &nbsp;·&nbsp;
     <a href="#download"><strong>📥 Baixar</strong></a> &nbsp;·&nbsp;
     <a href="https://kurocat.org/pt/vs/bongo-cat/"><strong>⚡ vs Bongo Cat</strong></a> &nbsp;·&nbsp;
     <a href="https://kurocat.org/pt/obs/"><strong>🎥 OBS</strong></a> &nbsp;·&nbsp;
@@ -72,6 +74,29 @@
   <a href="https://kurocat.org/skins/?tab=accessories&amp;lang=pt">🎩 Acessórios</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skins/?tab=studio&amp;lang=pt">🖌️ Estúdio Web</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skins/?tab=api&amp;lang=pt">✦ Criar com IA</a>
+</p>
+
+---
+
+<a id="skills"></a>
+
+## 🧩 Praça Aberta de Skills (Códigos em 1 Clique · Sandbox Offline · Cocriação com IA)
+
+<a href="https://kurocat.org/skills/?lang=en" target="_blank" rel="noopener">
+  <img src="../skills-plaza-demo-en.webp" alt="Praça Aberta de Skills KuroCat: instalação em 1 clique de ☕ Cat Café Barista e 📊 Relatório Diário de Digitação, sandbox offline e cocriação com IA" width="100%" />
+</a>
+
+- **Instalação em 1 clique por código · Usa o seu gato atual**: Clique direito → **Interagir → Skills**, cole qualquer código `KCS-` para instalar sob demanda (zero peso pré-instalado) e cada skill aparece automaticamente com o seu gato ativo, incluindo skins e acessórios da comunidade.
+- **2 skills oficiais de lançamento**: ☕ **Cat Café Barista (`KCS-CAT-CAFE`)** (balcão 3D transparente com café coado automático, 5 artes latte desenhadas à mão e 3 xícaras clicáveis para beber) e 📊 **Relatório Diário de Digitação (`KCS-DAILY-STATS`)** (curva de produtividade 24h, lembrete de fim de expediente e card 1080×1440 para compartilhar).
+- **100% código aberto · Sandbox local sem internet**: Todo código das skills é público, validado com SHA-256 na instalação e travado em `connect-src 'none'` sem requisições de rede; pausa automaticamente em campos de senha e nunca registra o conteúdo digitado.
+- **Crie skills com qualquer IA · Envio aberto via PR**: Copie o prompt de IA integrado na Praça de Skills para criar novas skills em minutos e envie um PR pelo [GitHub (`qianyiai/KuroCat-Skills`)](https://github.com/qianyiai/KuroCat-Skills) ou [Tencent Cloud CNB](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror) para compartilhar com todos!
+
+<p align="center">
+  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">Abrir a Praça de Skills KuroCat (kurocat.org/skills) →</a></strong> &nbsp;·&nbsp;
+  <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe">☕ Cat Café Barista</a> &nbsp;·&nbsp;
+  <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/daily-typing-report">📊 Relatório Diário</a> &nbsp;·&nbsp;
+  <a href="https://kurocat.org/skills/?lang=en">✦ Enviar minha Skill</a> &nbsp;·&nbsp;
+  <a href="https://github.com/qianyiai/KuroCat-Skills">📦 Repo de Skills</a>
 </p>
 
 ---

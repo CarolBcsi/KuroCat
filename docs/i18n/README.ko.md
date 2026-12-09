@@ -21,6 +21,7 @@
   <p>
     <a href="https://kurocat.org/ko/"><img src="https://img.shields.io/badge/Website-kurocat.org-d4f044?style=flat-square&logo=googlechrome&logoColor=111" alt="Official Website" /></a>
     <a href="https://kurocat.org/skins/?lang=ko"><img src="https://img.shields.io/badge/Skin%20Plaza-kurocat.org%2Fskins-d4f044?style=flat-square&amp;labelColor=18181b" alt="KuroCat 스킨 광장" /></a>
+    <a href="https://kurocat.org/skills/?lang=en"><img src="https://img.shields.io/badge/Skills%20Plaza-kurocat.org%2Fskills-d4f044?style=flat-square&amp;labelColor=18181b" alt="KuroCat 스킬 광장" /></a>
     <a href="https://github.com/qianyiai/KuroCat/stargazers"><img src="https://img.shields.io/github/stars/qianyiai/KuroCat?style=flat-square&color=eab308" alt="GitHub Stars" /></a>
     <a href="https://github.com/qianyiai/KuroCat/releases/latest"><img src="https://img.shields.io/github/v/release/qianyiai/KuroCat?style=flat-square&color=38bdf8" alt="Latest Release" /></a>
     <a href="https://github.com/qianyiai/KuroCat/blob/main/LICENSE"><img src="https://img.shields.io/github/license/qianyiai/KuroCat?style=flat-square&color=22c55e" alt="MIT License" /></a>
@@ -30,6 +31,7 @@
   <p>
     <a href="https://kurocat.org/ko/"><strong>🌐 3D 체험</strong></a> &nbsp;·&nbsp;
     <a href="https://kurocat.org/skins/?lang=ko"><strong>🎨 스킨 광장</strong></a> &nbsp;·&nbsp;
+    <a href="https://kurocat.org/skills/?lang=en"><strong>🧩 스킬 광장</strong></a> &nbsp;·&nbsp;
     <a href="#download"><strong>📥 다운로드</strong></a> &nbsp;·&nbsp;
     <a href="https://kurocat.org/ko/vs/bongo-cat/"><strong>⚡ vs Bongo Cat</strong></a> &nbsp;·&nbsp;
     <a href="https://kurocat.org/ko/obs/"><strong>🎥 OBS</strong></a> &nbsp;·&nbsp;
@@ -72,6 +74,29 @@
   <a href="https://kurocat.org/skins/?tab=accessories&amp;lang=ko">🎩 액세서리</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skins/?tab=studio&amp;lang=ko">🖌️ 웹 커스텀 공방</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skins/?tab=api&amp;lang=ko">✦ AI 펫 투고</a>
+</p>
+
+---
+
+<a id="skills"></a>
+
+## 🧩 오픈 스킬 광장 (원클릭 스킬 코드 · 오프라인 샌드박스 · AI 공동 창작)
+
+<a href="https://kurocat.org/skills/?lang=en" target="_blank" rel="noopener">
+  <img src="../skills-plaza-demo-en.webp" alt="KuroCat 오픈 스킬 광장: 원클릭 스킬 코드 설치 · ☕ 고양이 카페 바리스타 & 📊 오늘의 타이핑 리포트 · 오프라인 샌드박스 · AI 공동 창작" width="100%" />
+</a>
+
+- **스킬 코드 원클릭 설치 · 내 고양이에 자동 적용**: 우클릭 → **「상호작용 → 스킬」** 에 `KCS-` 스킬 코드를 붙여넣으면 필요한 스킬만 즉시 설치(기본 프리인스톨 0)되며, 현재 키우고 있는 고양이(커뮤니티 스킨·액세서리 포함)로 실시간 렌더링됩니다.
+- **공식 대표 스킬 2종 동시 출시**: ☕ **고양이 카페 바리스타 (`KCS-CAT-CAFE`)** (3D 투명 우드 바 방치 핸드드립·직접 그리는 라떼아트 5종·클릭해 마시는 3잔 트레이) 및 📊 **오늘의 타이핑 리포트 (`KCS-DAILY-STATS`)** (24시간 효율 그래프·퇴근 알림·1080×1440 고양이 전적 이미지 저장).
+- **100% 오픈소스 · 외부 통신 제로 샌드박스**: 모든 스킬 소스 공개, 설치 시 SHA-256 무결성 검증, 실행 시 `connect-src 'none'` 으로 외부 네트워크를 완전 차단하며 비밀번호 입력 시 자동 일시정지되어 키 입력 내용은 절대 기록하지 않습니다.
+- **AI로 손쉽게 스킬 제작 · 듀얼 채널 투고**: 스킬 광장 내장 AI 개발 프롬프트를 원하는 AI에 복사해 새 스킬을 빠르게 만들고, [GitHub (`qianyiai/KuroCat-Skills`)](https://github.com/qianyiai/KuroCat-Skills) 또는 [Tencent Cloud CNB](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror) PR로 전 세계 사용자와 공유해 보세요!
+
+<p align="center">
+  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">KuroCat 오픈 스킬 광장 열기 (kurocat.org/skills) →</a></strong> &nbsp;·&nbsp;
+  <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe">☕ 고양이 카페 바리스타</a> &nbsp;·&nbsp;
+  <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/daily-typing-report">📊 오늘의 타이핑 리포트</a> &nbsp;·&nbsp;
+  <a href="https://kurocat.org/skills/?lang=en">✦ 내 스킬 투고</a> &nbsp;·&nbsp;
+  <a href="https://github.com/qianyiai/KuroCat-Skills">📦 스킬 소스 저장소</a>
 </p>
 
 ---
