@@ -54,7 +54,8 @@
   <strong>🌐 <a href="https://kurocat.org/zh-tw/">開啟官網線上試玩（直接敲鍵盤 &amp; 摸貓頭）→</a></strong> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/wake-pet-9s.mp4">🐈‍⬛ 9s 含音效 MP4</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/whale-douyin-14s.mp4">🐳 大肥魚 1080P 原片</a> &nbsp;·&nbsp;
-  <a href="https://kurocat.org/media/fishing-v519-18s.mp4">⛵ 帆船釣魚 1080P 原片</a>
+  <a href="https://kurocat.org/media/fishing-v519-18s.mp4">⛵ 帆船釣魚 1080P 原片</a> &nbsp;·&nbsp;
+  <a href="https://kurocat.org/media/skills-v523-18s.mp4">☕ 技能生態 1080P 原片</a>
 </p>
 
 ---
@@ -85,7 +86,7 @@
 ## 🧩 開源技能廣場（一鍵技能碼 · 零外網沙箱 · AI 共創）
 
 <a href="https://kurocat.org/skills/?lang=zh" target="_blank" rel="noopener">
-  <img src="../skills-plaza-demo.webp" alt="KuroCat 開源技能廣場：一鍵技能碼安裝 ☕ 貓貓咖啡廳與 📊 今日打字戰績、純本地零外網沙箱與 AI 共建" width="100%" />
+  <img src="../skills-demo.webp" alt="KuroCat 開源技能生態實機展示：☕ 貓貓咖啡廳 3D 透明吧台手沖與互動拉花 · 📊 今日打字戰績 24h 效率曲線與專屬貓咪戰績圖" width="100%" />
 </a>
 
 - **一鍵技能碼安裝 · 自動適配你的貓**：用戶端右鍵 **「互動 → 技能」** 貼上 `KCS-` 技能碼即裝即用（預設零預裝不臃腫），所有技能皆會自動以你目前正在養的貓咪（含社群皮膚與飾品）即時呈現。
@@ -94,7 +95,8 @@
 - **AI 一鍵造技能 · 雙管道共建**：技能廣場內建 AI 技能開發提示詞，複製給任意 AI 即可快速創作新技能，歡迎透過 [GitHub（`qianyiai/KuroCat-Skills`）](https://github.com/qianyiai/KuroCat-Skills) 或 [騰訊雲 CNB](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror) 提交 PR 分享給全網玩家！
 
 <p align="center">
-  <strong>🧩 <a href="https://kurocat.org/skills/?lang=zh">開啟 KuroCat 開源技能廣場（kurocat.org/skills）→</a></strong> &nbsp;·&nbsp;
+  <strong>🎬 <a href="https://kurocat.org/media/skills-v523-18s.mp4">觀看 18s 貓貓咖啡廳 &amp; 打字戰績 1080P 原片 →</a></strong> &nbsp;·&nbsp;
+  <strong>🧩 <a href="https://kurocat.org/skills/?lang=zh">開啟開源技能廣場（kurocat.org/skills）→</a></strong><br />
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe">☕ 貓貓咖啡廳</a> &nbsp;·&nbsp;
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/daily-typing-report">📊 今日打字戰績</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skills/?lang=zh">✦ 投稿我的技能</a> &nbsp;·&nbsp;

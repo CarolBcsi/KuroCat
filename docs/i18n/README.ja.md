@@ -52,7 +52,8 @@
   <strong>🌐 <a href="https://kurocat.org/ja/">公式サイトで 3D 体験 →</a></strong> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/wake-pet-9s-ja.mp4">🐈‍⬛ 9秒音声付き MP4</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/whale-douyin-14s-ja.mp4">🐳 クジラ娘 1080P 動画</a> &nbsp;·&nbsp;
-  <a href="https://kurocat.org/media/fishing-v519-18s-en.mp4">⛵ 帆船釣り 1080P 動画</a>
+  <a href="https://kurocat.org/media/fishing-v519-18s-en.mp4">⛵ 帆船釣り 1080P 動画</a> &nbsp;·&nbsp;
+  <a href="https://kurocat.org/media/skills-v523-18s-en.mp4">☕ オープンスキル 1080P 動画</a>
 </p>
 
 ---
@@ -83,7 +84,7 @@
 ## 🧩 オープン スキル広場（スキルコード導入 · 完全オフラインサンドボックス · AI 共創）
 
 <a href="https://kurocat.org/skills/?lang=en" target="_blank" rel="noopener">
-  <img src="../skills-plaza-demo-en.webp" alt="KuroCat オープン スキル広場：スキルコード導入・☕ 猫カフェバリスタ＆📊 今日のタイピング戦績・完全オフラインサンドボックス・AI 共創" width="100%" />
+  <img src="../skills-demo-en.webp" alt="KuroCat オープンスキル実機デモ：☕ 猫カフェバリスタ 3D 透過カウンター手淹れ＆ラテアート + 📊 今日のタイピング戦績 24時間グラフ＆シェアカード" width="100%" />
 </a>
 
 - **スキルコードで即導入 · 愛猫に自動適応**：右クリック → **「操作 → スキル」** に `KCS-` スキルコードを貼り付けるだけでオンデマンド導入（初期プリインストールゼロ）。すべてのスキルが現在育成中の猫（コミュニティスキン・アクセサリー含む）でリアルタイム動作します。
@@ -92,7 +93,8 @@
 - **AI で簡単スキル制作 · ダブルチャネル投稿**：スキル広場内蔵の AI 開発プロンプトをコピーして好きな AI に渡すだけで新スキルを制作可能。[GitHub（`qianyiai/KuroCat-Skills`）](https://github.com/qianyiai/KuroCat-Skills) または [Tencent Cloud CNB](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror) への PR 投稿で世界中のユーザーに共有できます！
 
 <p align="center">
-  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">KuroCat オープン スキル広場を開く（kurocat.org/skills）→</a></strong> &nbsp;·&nbsp;
+  <strong>🎬 <a href="https://kurocat.org/media/skills-v523-18s-en.mp4">18秒 猫カフェ＆打鍵戦績 1080P 60fps 音声付き動画を見る →</a></strong> &nbsp;·&nbsp;
+  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">オープン スキル広場を開く（kurocat.org/skills）→</a></strong><br />
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe">☕ 猫カフェバリスタ</a> &nbsp;·&nbsp;
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/daily-typing-report">📊 今日のタイピング戦績</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skills/?lang=en">✦ スキルを投稿</a> &nbsp;·&nbsp;

@@ -52,7 +52,8 @@
   <strong>🌐 <a href="https://kurocat.org/es/">Probar Demo 3D interactiva →</a></strong> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/wake-pet-9s-en.mp4">🐈‍⬛ MP4 9s con audio</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/whale-douyin-14s-es.mp4">🐳 BigFish 1080P 60fps</a> &nbsp;·&nbsp;
-  <a href="https://kurocat.org/media/fishing-v519-18s-en.mp4">⛵ Pesca en Velero 1080P 60fps</a>
+  <a href="https://kurocat.org/media/fishing-v519-18s-en.mp4">⛵ Pesca en Velero 1080P 60fps</a> &nbsp;·&nbsp;
+  <a href="https://kurocat.org/media/skills-v523-18s-en.mp4">☕ Skills Abiertos 1080P 60fps</a>
 </p>
 
 ---
@@ -83,7 +84,7 @@
 ## 🧩 Plaza Abierta de Skills (Códigos en 1 Clic · Sandbox Sin Red · Co-Creación con IA)
 
 <a href="https://kurocat.org/skills/?lang=en" target="_blank" rel="noopener">
-  <img src="../skills-plaza-demo-en.webp" alt="KuroCat Plaza Abierta de Skills: instalación en 1 clic de ☕ Cat Café Barista y 📊 Informe Diario de Escritura, sandbox sin red y co-creación con IA" width="100%" />
+  <img src="../skills-demo-en.webp" alt="Demo en vivo de KuroCat Skills Abiertos: ☕ Cat Café Barista barra 3D transparente y arte latte + 📊 Informe Diario de Escritura con curva 24h y tarjeta compartible" width="100%" />
 </a>
 
 - **Instalación en 1 clic con código · Se adapta a tu gato**: Clic derecho → **Interactuar → Habilidades**, pega cualquier código `KCS-` para instalar bajo demanda (cero extras preinstalados) y cada skill se muestra al instante con tu gato activo, incluidos skins y accesorios comunitarios.
@@ -92,7 +93,8 @@
 - **Crea skills con cualquier IA · Envíos abiertos por PR**: Copia el prompt de IA integrado en la Plaza de Skills para crear nuevos skills rápidamente y compártelos mediante PR en [GitHub (`qianyiai/KuroCat-Skills`)](https://github.com/qianyiai/KuroCat-Skills) o [Tencent Cloud CNB](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror).
 
 <p align="center">
-  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">Abrir la Plaza de Skills KuroCat (kurocat.org/skills) →</a></strong> &nbsp;·&nbsp;
+  <strong>🎬 <a href="https://kurocat.org/media/skills-v523-18s-en.mp4">Ver video 1080P 60fps de 18s (Cat Café e Informe Diario) →</a></strong> &nbsp;·&nbsp;
+  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">Abrir Plaza de Skills (kurocat.org/skills) →</a></strong><br />
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe">☕ Cat Café Barista</a> &nbsp;·&nbsp;
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/daily-typing-report">📊 Informe Diario</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skills/?lang=en">✦ Enviar mi Skill</a> &nbsp;·&nbsp;

@@ -52,7 +52,8 @@
   <strong>🌐 <a href="https://kurocat.org/ru/">Открыть 3D-демо на сайте →</a></strong> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/wake-pet-9s-en.mp4">🐈‍⬛ MP4 9с со звуком</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/whale-douyin-14s-ru.mp4">🐳 BigFish 1080P 60fps</a> &nbsp;·&nbsp;
-  <a href="https://kurocat.org/media/fishing-v519-18s-en.mp4">⛵ Рыбалка 1080P 60fps</a>
+  <a href="https://kurocat.org/media/fishing-v519-18s-en.mp4">⛵ Рыбалка 1080P 60fps</a> &nbsp;·&nbsp;
+  <a href="https://kurocat.org/media/skills-v523-18s-en.mp4">☕ Навыки 1080P 60fps</a>
 </p>
 
 ---
@@ -83,7 +84,7 @@
 ## 🧩 Открытая площадка навыков (Коды в 1 клик · Офлайн-песочница · Создание с ИИ)
 
 <a href="https://kurocat.org/skills/?lang=en" target="_blank" rel="noopener">
-  <img src="../skills-plaza-demo-en.webp" alt="Открытая площадка навыков KuroCat: установка в 1 клик ☕ Кото-кафе Бариста и 📊 Дневной отчёт печати, офлайн-песочница и создание с ИИ" width="100%" />
+  <img src="../skills-demo-en.webp" alt="Живое демо открытых навыков KuroCat: ☕ Кото-кафе Бариста 3D-стойка и латте-арт + 📊 Дневной отчёт печати с 24ч графиком и карточкой" width="100%" />
 </a>
 
 - **Установка в 1 клик по коду · С вашим текущим котом**: ПКМ → **Интерактив → Навыки**, вставьте код `KCS-` для установки по запросу (без предустановленного лишнего веса) — все навыки работают с вашим активным питомцем, включая скины и аксессуары сообщества.
@@ -92,7 +93,8 @@
 - **Создавайте навыки с любым ИИ · Приём PR**: Скопируйте встроенный ИИ-промпт на Площадке навыков, чтобы быстро создать свой навык, и отправьте PR через [GitHub (`qianyiai/KuroCat-Skills`)](https://github.com/qianyiai/KuroCat-Skills) или [Tencent Cloud CNB](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror)!
 
 <p align="center">
-  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">Открыть Площадку навыков KuroCat (kurocat.org/skills) →</a></strong> &nbsp;·&nbsp;
+  <strong>🎬 <a href="https://kurocat.org/media/skills-v523-18s-en.mp4">Смотреть видео 1080P 60fps со звуком (18с) →</a></strong> &nbsp;·&nbsp;
+  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">Открыть Площадку навыков (kurocat.org/skills) →</a></strong><br />
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe">☕ Кото-кафе Бариста</a> &nbsp;·&nbsp;
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/daily-typing-report">📊 Дневной отчёт</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skills/?lang=en">✦ Предложить навык</a> &nbsp;·&nbsp;

@@ -52,7 +52,8 @@
   <strong>🌐 <a href="https://kurocat.org/ko/">공식 사이트 3D 체험 →</a></strong> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/wake-pet-9s-ko.mp4">🐈‍⬛ 9초 사운드 MP4</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/media/whale-douyin-14s-ko.mp4">🐳 고래소녀 1080P 영상</a> &nbsp;·&nbsp;
-  <a href="https://kurocat.org/media/fishing-v519-18s-en.mp4">⛵ 돛단배 낚시 1080P 영상</a>
+  <a href="https://kurocat.org/media/fishing-v519-18s-en.mp4">⛵ 돛단배 낚시 1080P 영상</a> &nbsp;·&nbsp;
+  <a href="https://kurocat.org/media/skills-v523-18s-en.mp4">☕ 오픈 스킬 1080P 영상</a>
 </p>
 
 ---
@@ -83,7 +84,7 @@
 ## 🧩 오픈 스킬 광장 (원클릭 스킬 코드 · 오프라인 샌드박스 · AI 공동 창작)
 
 <a href="https://kurocat.org/skills/?lang=en" target="_blank" rel="noopener">
-  <img src="../skills-plaza-demo-en.webp" alt="KuroCat 오픈 스킬 광장: 원클릭 스킬 코드 설치 · ☕ 고양이 카페 바리스타 & 📊 오늘의 타이핑 리포트 · 오프라인 샌드박스 · AI 공동 창작" width="100%" />
+  <img src="../skills-demo-en.webp" alt="KuroCat 오픈 스킬 실기 데모: ☕ 고양이 카페 바리스타 3D 투명 바 핸드드립 & 라떼아트 + 📊 오늘의 타이핑 리포트 24시간 그래프 & 전용 카드" width="100%" />
 </a>
 
 - **스킬 코드 원클릭 설치 · 내 고양이에 자동 적용**: 우클릭 → **「상호작용 → 스킬」** 에 `KCS-` 스킬 코드를 붙여넣으면 필요한 스킬만 즉시 설치(기본 프리인스톨 0)되며, 현재 키우고 있는 고양이(커뮤니티 스킨·액세서리 포함)로 실시간 렌더링됩니다.
@@ -92,7 +93,8 @@
 - **AI로 손쉽게 스킬 제작 · 듀얼 채널 투고**: 스킬 광장 내장 AI 개발 프롬프트를 원하는 AI에 복사해 새 스킬을 빠르게 만들고, [GitHub (`qianyiai/KuroCat-Skills`)](https://github.com/qianyiai/KuroCat-Skills) 또는 [Tencent Cloud CNB](https://cnb.cool/kurocat/KuroCat/-/tree/skills-mirror) PR로 전 세계 사용자와 공유해 보세요!
 
 <p align="center">
-  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">KuroCat 오픈 스킬 광장 열기 (kurocat.org/skills) →</a></strong> &nbsp;·&nbsp;
+  <strong>🎬 <a href="https://kurocat.org/media/skills-v523-18s-en.mp4">18초 고양이 카페 &amp; 타이핑 리포트 1080P 60fps 영상 보기 →</a></strong> &nbsp;·&nbsp;
+  <strong>🧩 <a href="https://kurocat.org/skills/?lang=en">오픈 스킬 광장 열기 (kurocat.org/skills) →</a></strong><br />
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/cat-cafe">☕ 고양이 카페 바리스타</a> &nbsp;·&nbsp;
   <a href="https://github.com/qianyiai/KuroCat-Skills/tree/main/skills/daily-typing-report">📊 오늘의 타이핑 리포트</a> &nbsp;·&nbsp;
   <a href="https://kurocat.org/skills/?lang=en">✦ 내 스킬 투고</a> &nbsp;·&nbsp;
